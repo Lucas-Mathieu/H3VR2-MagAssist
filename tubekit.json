@@ -1,0 +1,19 @@
+{
+  "guid": "gunrig.magassist",
+  "name": "Mag Assist",
+  "version": "1.0.1",
+  "author": "Lucas-Mathieu",
+  "namespace": "Lucas_Mathieu",
+  "description": "A magazine held near the mag well goes in from farther away, for a gun held by its main grip. You set the distance and the angle.",
+  "retubed": "C:\\RETUBED",
+  "tubekit": "1.4.0",
+  "assembly": "MagAssist",
+  "package": {
+    "name": "Mag_Assist",
+    "files": ["README.md", "LICENSE"]
+  },
+  "bundles": [],
+  "items": null,
+  "retubedVersion": "0.3.4",
+  "website": "https://github.com/Lucas-Mathieu/H3VR2-MagAssist"
+}
