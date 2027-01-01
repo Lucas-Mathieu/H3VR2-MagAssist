@@ -2,7 +2,6 @@ obj/
 bin/
 build/
 dist/
-selftest_out/
 *.rsp
 *.user
 .vs/

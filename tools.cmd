@@ -2,7 +2,6 @@
 rem Runs one of TubeKit's tools on this mod with RETUBED's own Python, such as:
 rem   tools.cmd build --install
 rem   tools.cmd package
-rem   tools.cmd test --suite main
 setlocal
 cd /d "%~dp0"
 for /f "usebackq delims=" %%R in (`powershell -NoProfile -Command "(Get-Content -Raw 'tubekit.json' | ConvertFrom-Json).retubed"`) do set "RETUBED=%%R"

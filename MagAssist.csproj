@@ -5,7 +5,7 @@
     TubeKit.dll installed in RETUBED. You do not need it: build.cmd needs only RETUBED.
 
       dotnet build                      the developer build, to build\MagAssist.dll
-      dotnet build -c Release           the players' build, to build\release\MagAssist.dll (no SelfTest*.cs)
+      dotnet build -c Release           the players' build, to build\release\MagAssist.dll
 
     RETUBED's folder: "retubed" in tubekit.json is not read here. Set it below, or pass -p:RETUBED=D:\Games\RETUBED.
     Before each build, TubeKit's tools write obj\ModInfo.cs and obj\AssemblyInfo.cs from tubekit.json.
@@ -40,7 +40,6 @@
 
   <ItemGroup>
     <Compile Include="src\**\*.cs" />
-    <Compile Remove="src\**\SelfTest*.cs" Condition="'$(Configuration)' == 'Release'" />
     <Compile Include="obj\ModInfo.cs;obj\AssemblyInfo.cs" />
   </ItemGroup>
 

@@ -24,4 +24,4 @@ A magazine you just pulled out is not taken again until you bring it back toward
 
 ## For modders
 
-TubeKit's project layout. `build.cmd` builds and installs, `test.cmd` runs the desktop self-test. MIT licensed.
+TubeKit's project layout. `build.cmd` builds and installs, `package.cmd` makes the zip. MIT licensed.

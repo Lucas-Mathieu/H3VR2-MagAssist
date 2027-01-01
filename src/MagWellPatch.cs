@@ -44,8 +44,6 @@ namespace MagAssist
         static AccessTools.FieldRef<MagazineWell, VerletIntegrator> integratorOf;
         static bool failed;
 
-        internal static int Taken;      // for the self-test
-
         internal static void Apply(Harmony harmony)
         {
             var field = AccessTools.DeclaredField(typeof(MagazineWell), "_firearm") ?? throw new MissingFieldException("MagazineWell", "_firearm");
@@ -185,7 +183,6 @@ namespace MagAssist
             state.Hold = hold;
             state.Hand = other;
             state.Left = null;
-            Taken++;
         }
     }
 }

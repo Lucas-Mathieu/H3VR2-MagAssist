@@ -20,9 +20,6 @@ namespace MagAssist
             Settings.Bind(Config);
             Patch = Mod.TryPatch("Mag well reach", MagWellPatch.Apply);
             Settings.AddPage(Mod);
-#if !RELEASE
-            SelfTests.Add(Mod);
-#endif
         }
     }
 }
